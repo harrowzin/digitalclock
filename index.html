@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Digital Clock Widget</title>
+
+    <!-- Ícones e CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+    <link rel="stylesheet" href="./style.css"/>
+  </head>
+
+  <body>
+    <div id="clock">
+      <span id="time"></span>
+      <span id="weekday"></span>
+      <span id="date"></span>
+
+      <!-- Botão flutuante de configurações -->
+      <div id="setting-wrapper">
+        <button id="settings-btn" aria-label="Configurações"><i class="fas fa-cog"></i></button>
+      </div>
+    </div>
+
+    <!-- Modal de Configurações -->
+    <div id="settings-modal" class="modal">
+      <div class="modal-content">
+        <div class="close-btn" aria-label="Fechar"><i class="fas fa-times"></i></div>
+        <div class="modal-wrapper">
+          <div class="setting-option">
+            <h3>Configurações</h3>
+
+            <label for="background-color">Cor de Fundo</label>
+            <select id="background-color">
+              <option value="transparent">DM Sidebar</option>
+              <option value="#FFFFFF">LM Default White</option>
+              <option value="#F7F6F3">LM Off White</option>
+              <option value="#F1F1EF">LM Notion Grey</option>
+              <option value="#F4EEEE">LM Notion Brown</option>
+              <option value="#FAEBDD">LM Notion Orange</option>
+              <option value="#FBF3DB">LM Notion Yellow</option>
+              <option value="#EDF3EC">LM Notion Green</option>
+              <option value="#E7F3F8">LM Notion Blue</option>
+              <option value="#F6F3F9">LM Notion Purple</option>
+              <option value="#FAF1F5">LM Notion Pink</option>
+              <option value="#FDEBEC">LM Notion Red</option>
+              <option value="#191919">DM Default</option>
+              <option value="#262626">DM Hover</option>
+              <option value="#434040">DM Notion Brown</option>
+              <option value="#594A3A">DM Notion Orange</option>
+              <option value="#FDEBB9">DM Notion Yellow</option>
+              <option value="#D6FAD8">DM Notion Green</option>
+              <option value="#364954">DM Notion Blue</option>
+              <option value="#443F57">DM Notion Purple</option>
+              <option value="#533B4C">DM Notion Pink</option>
+              <option value="#594141">DM Notion Red</option>
+            </select>
+          </div>
+
+          <div class="setting-option">
+            <label for="font-color">Cor da Fonte</label>
+            <select id="font-color">
+              <option value="#37352F">LM Notion Default</option>
+              <option value="#787774">LM Notion Grey</option>
+              <option value="#9F6B53">LM Notion Brown</option>
+              <option value="#D9730D">LM Notion Orange</option>
+              <option value="#CB912F">LM Notion Yellow</option>
+              <option value="#448361">LM Notion Green</option>
+              <option value="#337EA9">LM Notion Blue</option>
+              <option value="#9065B0">LM Notion Purple</option>
+              <option value="#C14C8A">LM Notion Pink</option>
+              <option value="#D44C47">LM Notion Red</option>
+              <option value="#979A9B">DM Notion Grey</option>
+              <option value="#D4D4D4">DM White</option>
+              <option value="#937264">DM Notion Brown</option>
+              <option value="#FFA344">DM Notion Orange</option>
+              <option value="#FFDC49">DM Notion Yellow</option>
+              <option value="#4DAB9A">DM Notion Green</option>
+              <option value="#529CCA">DM Notion Blue</option>
+              <option value="#9A6DD7" selected>DM Notion Purple</option>
+              <option value="#E255A1">DM Notion Pink</option>
+              <option value="#FF7369">DM Notion Red</option>
+            </select>
+          </div>
+
+          <div class="setting-option">
+            <label for="font-family">Fonte</label>
+            <select id="font-family">
+              <option value="'Karla', sans-serif" selected>Karla</option>
+              <option value="'Kode Mono', serif">Mono</option>
+              <option value="'Space Grotesk', sans-serif">Grotesk</option>
+            </select>
+
+            <button id="save-btn">👉Salvar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
